@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW3 Felipe Vianna</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: bisque;">
+    
+    <h1>Welcome to my Website</h1>
+
+    <p class = "A">
+        <b>Navigate</b>
+        <br><br>
+        <button id = "homeButton">Home Page</button>
+          <script>
+        const homeButton = document.getElementById('homeButton')
+        homeButton.addEventListener('click', function(){
+            window.location.href = "index.html";
+        })
+    </script>
+        <button id = "pageButton">Page Two</button>
+        <script>
+        const pageButton = document.getElementById('pageButton')
+        pageButton.addEventListener('click', function(){
+            window.location.href = "pageTwo.html";
+        })
+    </script>
+    </p>
+    <br>
+      <p id = 'secondary'>
+    <span style="margin-left:2em;">My name is Felipe Vianna, I am a Computer Science and Finance combined major student at Northeastern University, and I</span>
+    am from Sao Paulo, Brazil. I moved to Boston in 2023, when I started studying at Northeastern as a freshman, and expect to 
+    go back to brazil in the summer of 2027, once I graduate. My career plan is to work as an equities analyst in Sao Paulo. Just like
+    New York has Wall Street, Sao Paulo has its own financial hub in the Faria Lima street. 
+    <br><span style="margin-left:2em;"></span>
+    Currently, I spend most of my free time either reading or exercising. I enjoy reading non-fiction books, especially stories about 
+    funds and their managers, or athletes I am a fan of. As a kid, all I was given to read were fiction books, which made me absolutely hate
+    reading at the time. To this day I still can't stand reading a fiction book. While people argue that they work one's creativity, 
+    I would much rather watch a movie or tv show, as they give stories a lot more life, especially with their use of visual effects 
+    and soundtracks. 
+    <br><span style="margin-left:2em;"></span>
+    When it comes to exercise, I go to the gym and also practice
+    Brazilian Jiu Jitsu, in which I am a blue belt. Jiu Jitsu is about controlling your opponent, and is frequently referred to as "human chess".
+    Many people who work in high-stakes environments gravitate towards it because it involves so much strategy and the ability to solve problems
+    under pressure, which can be translated into other aspects of their lives.
+<br>
+      </p>
+
+      <h3>
+        Contact
+      </h3>
+      <p id = "main" style="text-align: center;">
+        <a href="mailto:vianna.f@northeastern.edu">Click to email me at vianna.f@northeastern.edu.</a>
+      </p>
+    <img src="https://bjj-rules.com/wp-content/uploads/2025/08/roger-gracie-marcus-buchecha.jpg", width="500"> 
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+h1 {
+    text-align: center;
+    font-size: 30;
+    color: black;
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    font-style: italic;
+    text-align: center;
+}
+
+p {
+    width: 800px;
+    margin: 0 auto;
+}
+
+#main {
+    color: black;
+    background-color: rgb(202, 211, 175);
+}
+
+#secondary {
+    color: black;
+    background-color: rgb(191, 202, 214);
+}
+
+.A {
+    border: 2px solid black;
+    padding: 0 10px 20px 30px;
+}
+
+#c {
+   text-align: center; 
+}
